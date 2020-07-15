@@ -12,4 +12,4 @@ Welcome to the keskivonfer-maltego wiki!
 ![](https://raw.githubusercontent.com/megadose/keskivonfer-maltego/master/pictures/1.png)
 ![](https://raw.githubusercontent.com/megadose/keskivonfer-maltego/master/pictures/2.png)
 # Enjoy
-![](https://raw.githubusercontent.com/megadose/keskivonfer-maltego/master/pictures/demo.gif)
+![](https://raw.githubusercontent.com/megadose/keskivonfer-maltego/master/demo.gif)
